@@ -137,3 +137,36 @@ export const StyledBalloon = styled.div`
   }
 `;
 
+export const StyledNail = styled.div`
+  width: 4px;
+  height: 30px;
+  background-color: #333;
+  position: fixed;
+  z-index: 5;
+  transform-origin: top center;
+  transform: rotate(45deg);
+  
+  &::before {
+    content: "";
+    width: 12px;
+    height: 12px;
+    background-color: #555;
+    border-radius: 50%;
+    position: absolute;
+    top: -6px;
+    left: -4px;
+  }
+  
+  &::after {
+    content: "";
+    width: 0;
+    height: 0;
+    border-left: 2px solid transparent;
+    border-right: 2px solid transparent;
+    border-top: 15px solid #333;
+    position: absolute;
+    bottom: -15px;
+    left: 0;
+  }
+`;
+

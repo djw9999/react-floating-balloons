@@ -29,7 +29,7 @@
   },
   "scripts": {
     "build": "rm -rf dist && mkdir dist &&  babel src/ -d dist --copy-files",
-    "demo": "webpack-dev-server --inline --hot --config demo/webpack.config.js --content-base demo/",
+    "demo": "NODE_OPTIONS=--openssl-legacy-provider webpack-dev-server --inline --hot --config demo/webpack.config.js --content-base demo/",
     "prepublish": "npm run build",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
